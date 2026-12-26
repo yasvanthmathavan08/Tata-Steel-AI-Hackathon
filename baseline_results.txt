@@ -1,0 +1,56 @@
+TATA STEEL AI HACKATHON
+WEEK 1 – OVERVIEW
+
+Domain: AI & Data Intelligence
+Week: 1
+Duration: Days 1–5
+
+ABOUT WEEK 1:
+Week 1 focuses on building a strong foundation in Python programming, logical thinking, and data literacy. The main objective is to understand the basics of programming and prepare for future AI and data analysis activities.
+
+WEEK 1 OBJECTIVES:
+1. Assess my current knowledge of Python, logic, and data literacy.
+2. Set up the required development environment.
+3. Understand Python variables and data types.
+4. Practise Python input and output operations.
+5. Learn conditional statements and loops.
+6. Create a GitHub repository and document my learning progress.
+
+DAILY ACTIVITIES:
+
+Day 1 – Baseline Assessment
+Assess my current knowledge of Python, logical thinking, and data literacy.
+
+Day 2 – Environment Setup
+Install and configure Python, Jupyter Notebook, and Git.
+
+Day 3 – Python Fundamentals
+Practise variables, data types, and input/output operations.
+
+Day 4 – Conditional Statements and Loops
+Solve five Python exercises using conditions and loops.
+
+Day 5 – GitHub Repository and Results
+Create a GitHub repository and record baseline assessment results.
+
+EXPECTED OUTCOMES:
+- Basic understanding of Python programming.
+- Improved logical thinking and problem-solving skills.
+- Knowledge of variables, data types, and input/output.
+- Understanding of conditional statements and loops.
+- Familiarity with Git and GitHub.
+- A documented record of baseline results and learning progress.
+
+TOOLS USED:
+- Python
+- Jupyter Notebook
+- Git
+- GitHub
+
+FINAL DELIVERABLE:
+A Week 1 learning report with supporting proofs, including baseline assessment results and evidence of completed activities.
+
+CONCLUSION:
+Week 1 is the foundation for my Tata Steel AI Hackathon learning journey. By completing these activities, I aim to strengthen my programming fundamentals and prepare myself for data cleaning and analysis tasks in the upcoming weeks.
+
+Status: In Progress
